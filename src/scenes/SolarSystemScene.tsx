@@ -111,7 +111,12 @@ export function SolarSystemScene() {
         near: 0.1,
         far: 1200,
       }}
-      gl={{ antialias: false, powerPreference: "high-performance" }}
+      gl={{
+        antialias: false,
+        powerPreference: "high-performance",
+        // Keep the framebuffer so the canvas can be captured to an image
+        preserveDrawingBuffer: true,
+      }}
       onPointerMissed={() => {
         // Click on empty space clears focus (but not during the tour)
         const { tourActive, setFocus } = useSolarSystem.getState();

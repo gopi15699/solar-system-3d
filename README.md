@@ -2,6 +2,10 @@
 
 An interactive, cinematic 3D solar system built with **React + TypeScript + Three.js (React Three Fiber)**. Explore all 8 planets, the Sun, and the Moon with realistic relative motion, procedural surfaces, custom GLSL shaders, and a glassmorphism space UI.
 
+### ▶ [Live Demo](https://solar-system-3d-weld.vercel.app/)
+
+![Solar System 3D — Saturn and its rings](docs/screenshot.jpg)
+
 ## Features
 
 - **Full solar system** — Sun, Mercury → Neptune, plus Earth's Moon (nested orbit), with axial tilt, retrograde rotation (Venus, Uranus), and real orbital/rotation period ratios
